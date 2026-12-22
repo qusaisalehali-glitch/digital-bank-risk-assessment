@@ -16,7 +16,7 @@
 | `docs/01-scoping.md` | تحديد النطاق — المحاضرة 2 | ✅ جاهز |
 | `docs/02-asset-inventory.md` | جرد الأصول — المحاضرة 2 | ✅ جاهز |
 | `docs/03-cia-classification.md` | تصنيف CIA وFIPS 199 — المحاضرة 3 | ✅ جاهز |
-| `docs/04-threats-vulnerabilities.md` | التهديدات والثغرات — المحاضرة 4 | ⏳ قيد التحضير |
+| `docs/04-threats-vulnerabilities.md` | التهديدات والثغرات — المحاضرة 4 | ✅ جاهز |
 | `docs/05-risk-scenarios.md` | سيناريوهات المخاطر — المحاضرة 5 | ⏳ قيد التحضير |
 
 > كل تكليف يُضاف بـ commit مستقل يوضّح اسم العضو ورقم الملف.
